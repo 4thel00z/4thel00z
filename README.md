@@ -34,8 +34,8 @@ I ship products end-to-end: agents, retrieval, evals, and the backends and infra
 
 <!--RECENT_PROJECTS:start-->
 
-- **[pdfboss](https://github.com/4thel00z/pdfboss)** - From-scratch Rust PDF toolkit for Python: fast page rendering and text extraction via PyO3. Benchmarked faster than mainstream Python PDF libraries • Rust - latest release: [v2.18.0](https://github.com/4thel00z/pdfboss/releases/tag/v2.18.0) (2026-12-23)
 - **[4thel00z](https://github.com/4thel00z/4thel00z)** - My github frontpage.
+- **[pdfboss](https://github.com/4thel00z/pdfboss)** - From-scratch Rust PDF toolkit for Python: fast page rendering and text extraction via PyO3. Benchmarked faster than mainstream Python PDF libraries • Rust - latest release: [v2.18.0](https://github.com/4thel00z/pdfboss/releases/tag/v2.18.0) (2026-12-23)
 - **[turbosqlite](https://github.com/4thel00z/turbosqlite)** - Fast SQLite for Python: Rust core, SQLite compiled in, sync and asyncio APIs, RAM-first mode with awaitable durability • C
 - **[notslowapi](https://github.com/4thel00z/notslowapi)** - Like fastapi, but not slow. • HTML - latest release: [v0.2.0](https://github.com/4thel00z/notslowapi/releases/tag/v0.2.0) (2026-09-03)
 - **[ytdown](https://github.com/4thel00z/ytdown)** - Fastest youtube downloader library and cli in the world. Written in rust, with Python bindings. • Rust - latest release: [ytdown-web-v0.7.1](https://github.com/4thel00z/ytdown/releases/tag/ytdown-web-v0.7.1) (2026-12-03)
